@@ -51,6 +51,4 @@ python evaluate.py
 
 Background replacement reduces the accuracy loss on unseen backgrounds from about 34 to 15.5 percentage points.
 
-## Acknowledgement
 
-The code was written with the assistance of Claude (Anthropic).
